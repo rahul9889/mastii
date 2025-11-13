@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22684"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="GothamHTF-Book.otf">
+            <string>GothamHTF-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CollectionCellHomeCategoryCarousel" id="8rP-ck-au8" customClass="CollectionCellHomeCategoryCarousel" customModule="ALTT" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="210" height="139"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="F9u-Mz-UQD">
+                <rect key="frame" x="0.0" y="0.0" width="210" height="139"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4W2-md-dTm">
+                        <rect key="frame" x="0.0" y="68" width="210" height="45"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="45" id="j25-pQ-Ibc"/>
+                        </constraints>
+                    </view>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" pagingEnabled="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="2dD-VU-GR5">
+                        <rect key="frame" x="0.0" y="0.0" width="210" height="113"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <collectionViewLayout key="collectionViewLayout" id="nUu-iw-nxW" customClass="CenteredCollectionViewFlowLayout" customModule="CenteredCollectionView"/>
+                    </collectionView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SfL-41-FrU">
+                        <rect key="frame" x="25" y="131" width="160" height="0.0"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <fontDescription key="fontDescription" name="GothamHTF-Book" family="Gotham HTF" pointSize="14"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <pageControl opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" defersCurrentPageDisplay="YES" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="kaA-np-9ol">
+                        <rect key="frame" x="47" y="113" width="116" height="26"/>
+                        <color key="pageIndicatorTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="currentPageIndicatorTintColor" red="0.97647058819999999" green="0.61176470589999998" blue="0.10980392160000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <connections>
+                            <action selector="pagerChangedWithPager:" destination="8rP-ck-au8" eventType="touchUpInside" id="XC6-ls-FOZ"/>
+                        </connections>
+                    </pageControl>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="SfL-41-FrU" secondAttribute="bottom" constant="8" id="3Dp-1M-OhJ"/>
+                    <constraint firstAttribute="bottom" secondItem="kaA-np-9ol" secondAttribute="bottom" id="Gj8-1l-3cP"/>
+                    <constraint firstItem="kaA-np-9ol" firstAttribute="top" secondItem="2dD-VU-GR5" secondAttribute="bottom" id="Hg5-tP-r6s"/>
+                    <constraint firstItem="4W2-md-dTm" firstAttribute="bottom" secondItem="2dD-VU-GR5" secondAttribute="bottom" id="J8g-P9-QFq"/>
+                    <constraint firstAttribute="trailing" secondItem="2dD-VU-GR5" secondAttribute="trailing" id="M9w-El-off"/>
+                    <constraint firstItem="2dD-VU-GR5" firstAttribute="top" secondItem="F9u-Mz-UQD" secondAttribute="top" id="Maf-Jw-l7v"/>
+                    <constraint firstItem="SfL-41-FrU" firstAttribute="leading" secondItem="F9u-Mz-UQD" secondAttribute="leading" constant="25" id="TMK-8s-N2f"/>
+                    <constraint firstAttribute="trailing" secondItem="4W2-md-dTm" secondAttribute="trailing" id="c1k-ax-S0N"/>
+                    <constraint firstItem="kaA-np-9ol" firstAttribute="centerX" secondItem="F9u-Mz-UQD" secondAttribute="centerX" id="elI-wI-ca3"/>
+                    <constraint firstAttribute="trailing" secondItem="SfL-41-FrU" secondAttribute="trailing" constant="25" id="hzw-UM-KXW"/>
+                    <constraint firstItem="2dD-VU-GR5" firstAttribute="leading" secondItem="F9u-Mz-UQD" secondAttribute="leading" id="rxb-jf-qfC"/>
+                    <constraint firstItem="4W2-md-dTm" firstAttribute="leading" secondItem="F9u-Mz-UQD" secondAttribute="leading" id="tp0-az-FG1"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <size key="customSize" width="210" height="139"/>
+            <connections>
+                <outlet property="collectionView" destination="2dD-VU-GR5" id="Hjv-F3-qVs"/>
+                <outlet property="labelGenre" destination="SfL-41-FrU" id="Fp7-8F-jUa"/>
+                <outlet property="pager" destination="kaA-np-9ol" id="SgH-SE-h64"/>
+                <outlet property="viewBottomShadow" destination="4W2-md-dTm" id="3cV-8v-HBL"/>
+            </connections>
+            <point key="canvasLocation" x="255.07246376811597" y="28.459821428571427"/>
+        </collectionViewCell>
+    </objects>
+</document>

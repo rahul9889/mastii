@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CollectionCellStarting" id="sCq-qY-7Vp" customClass="CollectionCellStarting" customModule="altb" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="278" height="119"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="PKu-lm-h0r">
+                <rect key="frame" x="0.0" y="0.0" width="278" height="119"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="yGc-Va-bEo">
+                        <rect key="frame" x="0.0" y="1" width="277" height="90"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="5" minimumInteritemSpacing="5" id="e0j-Ba-Bii">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <connections>
+                            <outlet property="dataSource" destination="sCq-qY-7Vp" id="Q4R-Kj-wLj"/>
+                            <outlet property="delegate" destination="sCq-qY-7Vp" id="sxf-at-T1i"/>
+                        </connections>
+                    </collectionView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="yGc-Va-bEo" secondAttribute="trailing" constant="1" id="0hR-z5-ZRa"/>
+                    <constraint firstItem="yGc-Va-bEo" firstAttribute="leading" secondItem="PKu-lm-h0r" secondAttribute="leading" id="jDV-hf-hJg"/>
+                    <constraint firstItem="yGc-Va-bEo" firstAttribute="top" secondItem="PKu-lm-h0r" secondAttribute="top" constant="1" id="uOT-dw-8YU"/>
+                    <constraint firstAttribute="bottom" secondItem="yGc-Va-bEo" secondAttribute="bottom" constant="1" id="zKZ-si-glC"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <size key="customSize" width="278" height="119"/>
+            <connections>
+                <outlet property="collectionView" destination="yGc-Va-bEo" id="phZ-EQ-rEJ"/>
+            </connections>
+            <point key="canvasLocation" x="155.07246376811597" y="43.861607142857139"/>
+        </collectionViewCell>
+    </objects>
+</document>

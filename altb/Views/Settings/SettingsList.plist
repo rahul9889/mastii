@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>title</key>
+		<string>HD Quality Video Download</string>
+		<key>detail</key>
+		<string>On</string>
+		<key>isSwitchEnabled</key>
+		<true/>
+		<key>showSwitch</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Preferred Regional Language</string>
+		<key>detail</key>
+		<string>None</string>
+		<key>isSwitchEnabled</key>
+		<false/>
+		<key>showSwitch</key>
+		<false/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Notifications</string>
+		<key>detail</key>
+		<string>On</string>
+		<key>isSwitchEnabled</key>
+		<true/>
+		<key>showSwitch</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Auto Play</string>
+		<key>detail</key>
+		<string>On</string>
+		<key>isSwitchEnabled</key>
+		<true/>
+		<key>showSwitch</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Downloads</string>
+		<key>detail</key>
+		<string>WIFI only - On</string>
+		<key>isSwitchEnabled</key>
+		<true/>
+		<key>showSwitch</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Parental Lock</string>
+		<key>detail</key>
+		<string>Create Pin</string>
+		<key>isSwitchEnabled</key>
+		<false/>
+		<key>showSwitch</key>
+		<false/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>Continue Watching</string>
+		<key>detail</key>
+		<string>Clear History</string>
+		<key>isSwitchEnabled</key>
+		<false/>
+		<key>showSwitch</key>
+		<false/>
+	</dict>
+    <dict>
+        <key>title</key>
+        <string>Activate Tv Code</string>
+        <key>detail</key>
+        <string>activate</string>
+        <key>isSwitchEnabled</key>
+        <false/>
+        <key>showSwitch</key>
+        <false/>
+    </dict>
+</array>
+</plist>

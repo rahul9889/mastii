@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print over the elements you want to print 1</string>
+		<key>detail</key>
+		<string>s we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements youover the elements you want to print 2</string>
+		<key>detail</key>
+		<string>We need to implement only the didSelectRowAt method and do it as simWe need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 2</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print 3</string>
+		<key>detail</key>
+		<string>We need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden vaWe need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 3</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to pover the elements you want to print 4</string>
+		<key>detail</key>
+		<string>dden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 4</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print 5</string>
+		<key>detail</key>
+		<string>We need to implement only the didSelectRowAt method and do it as simple as we can.We need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 5</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print 6</string>
+		<key>detail</key>
+		<string>We need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRowsWe need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 6</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print 7</string>
+		<key>detail</key>
+		<string>We need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isWe need to implement only the didSelectRowAt method and do it as simple as we can. In this example we have our array of models that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 7</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>title</key>
+		<string>over the elements you want to print 8</string>
+		<key>detail</key>
+		<string>s that we will use to keep the state of the expandable cell. So at the tap of the cell we will invert the isHidden value on our model (from true to false and viceversa) and the trick here is to just call the reloadRows function 8</string>
+		<key>hidden</key>
+		<true/>
+	</dict>
+</array>
+</plist>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>video</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>Auto</string>
+			<key>value</key>
+			<string>1</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>360p</string>
+			<key>value</key>
+			<string>500000</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>720pH</string>
+			<key>value</key>
+			<string>200000</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>1080pH</string>
+			<key>value</key>
+			<string>4500000</string>
+		</dict>
+	</array>
+	<key>audio</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>None</string>
+			<key>value</key>
+			<string>0</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Auto</string>
+			<key>value</key>
+			<string>0</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>English, Stereo</string>
+			<key>value</key>
+			<string>English</string>
+		</dict>
+	</array>
+	<key>text</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>None</string>
+			<key>value</key>
+			<string>0</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Auto</string>
+			<key>value</key>
+			<string>0</string>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Unknown</string>
+			<key>value</key>
+			<string>unknown</string>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21513" systemVersion="22D49" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="DownloadContentModel" representedClassName="DownloadContentModel" syncable="YES">
+        <attribute name="ageRated" optional="YES" attributeType="String"/>
+        <attribute name="contentId" optional="YES" attributeType="String"/>
+        <attribute name="desc" optional="YES" attributeType="String"/>
+        <attribute name="downloadExpiry" optional="YES" attributeType="String"/>
+        <attribute name="downloadStatus" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="fileSize" optional="YES" attributeType="String"/>
+        <attribute name="is_group" optional="YES" attributeType="String"/>
+        <attribute name="isCheck" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="isDownloaded" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="lang" optional="YES" attributeType="String"/>
+        <attribute name="langId" optional="YES" attributeType="String"/>
+        <attribute name="mediaDuration" optional="YES" attributeType="String"/>
+        <attribute name="mediaId" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="mediaPath" optional="YES" attributeType="String"/>
+        <attribute name="mediaThumb" optional="YES" attributeType="String"/>
+        <attribute name="meta" optional="YES" attributeType="String"/>
+        <attribute name="progress" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="seasonId" optional="YES" attributeType="String"/>
+        <attribute name="seasonName" optional="YES" attributeType="String"/>
+        <attribute name="seasonTitle" optional="YES" attributeType="String"/>
+        <attribute name="srt" optional="YES" attributeType="String"/>
+        <attribute name="title" optional="YES" attributeType="String"/>
+        <attribute name="token" optional="YES" attributeType="String"/>
+        <attribute name="type" optional="YES" attributeType="String"/>
+        <attribute name="url" optional="YES" attributeType="String"/>
+    </entity>
+</model>

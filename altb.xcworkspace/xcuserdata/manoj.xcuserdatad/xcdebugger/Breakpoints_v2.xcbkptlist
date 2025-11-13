@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "9479E68C-7BA5-4EC0-951D-903672CDDDC9"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7E09F2DA-CA16-4076-A6EE-3DC8547D6725"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1150"
+            endingLineNumber = "1150"
+            landmarkName = "makePlayerReady(url:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "89647CE8-05E7-4F3B-8EB0-37785EC46205"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1625"
+            endingLineNumber = "1625"
+            landmarkName = "collectionView(_:viewForSupplementaryElementOfKind:at:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "138196A2-B582-4B86-9AD0-15EF18D8D5E4"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1783"
+            endingLineNumber = "1783"
+            landmarkName = "collectionView(_:didSelectItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4A3A0AC9-391A-4484-A43B-1B223B25D987"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1791"
+            endingLineNumber = "1791"
+            landmarkName = "collectionView(_:didSelectItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F306D435-0265-49E5-91E7-423905859C2E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "466"
+            endingLineNumber = "466"
+            landmarkName = "playerStateNotification(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "65EFDCE1-7694-475D-9F1E-3E37A2240776"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "467"
+            endingLineNumber = "467"
+            landmarkName = "playerStateNotification(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F7CE2C46-8976-4EDD-9708-D0A22CF7061C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "465"
+            endingLineNumber = "465"
+            landmarkName = "playerStateNotification(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "71223DD2-5FE5-44B2-A6BB-8024A4543D2C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "787"
+            endingLineNumber = "787"
+            landmarkName = "callInContinueWatching()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C2EF8927-39C0-40A3-AF6A-2BE3F6F1BABF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "786"
+            endingLineNumber = "786"
+            landmarkName = "callInContinueWatching()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "49D722FA-70E6-4CB0-B896-817191091B4F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "842"
+            endingLineNumber = "842"
+            landmarkName = "callInContinueWatching()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E3B50AF6-F68E-4DBD-8635-7E60EA4BE53C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "843"
+            endingLineNumber = "843"
+            landmarkName = "callInContinueWatching()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "73F99DDD-5975-40B6-A140-37DD1FD6613E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1102"
+            endingLineNumber = "1102"
+            landmarkName = "getContentRecommended()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A182F689-8956-4D7B-BB40-344088A792B0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "188"
+            endingLineNumber = "188"
+            landmarkName = "useUrlForPlay()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A182F689-8956-4D7B-BB40-344088A792B0 - 2c635f58248debcd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ALTT.ContentDetailViewController.useUrlForPlay() -&gt; Swift.Bool"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/TabBar/Details/ContentDetailViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "188"
+                  endingLineNumber = "188"
+                  offsetFromSymbolStart = "734">
+               </Location>
+               <Location
+                  uuid = "A182F689-8956-4D7B-BB40-344088A792B0 - 387ae9afdfc4014d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (ALTT.ModelLeftMenuResultCatVod) -&gt; Swift.Bool in ALTT.ContentDetailViewController.useUrlForPlay() -&gt; Swift.Bool"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/TabBar/Details/ContentDetailViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "189"
+                  endingLineNumber = "189"
+                  offsetFromSymbolStart = "29">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A85F0DDF-39CB-4918-AABF-42D900CEFB11"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "563"
+            endingLineNumber = "563"
+            landmarkName = "paymentApi(isPlanId:packageMode:location:state:packageId:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A85F0DDF-39CB-4918-AABF-42D900CEFB11 - 888ca81f3f47982c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in ALTT.SubscriptionViewController.paymentApi(isPlanId: Swift.String, packageMode: Swift.String, location: __C.NSMutableDictionary, state: Swift.String, packageId: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "536"
+                  endingLineNumber = "536"
+                  offsetFromSymbolStart = "57632">
+               </Location>
+               <Location
+                  uuid = "A85F0DDF-39CB-4918-AABF-42D900CEFB11 - 29a41a35834b8f85"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in ALTT.SubscriptionViewController.paymentApi(isPlanId: Swift.String, packageMode: Swift.String, location: __C.NSMutableDictionary, state: Swift.String, packageId: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "537"
+                  endingLineNumber = "537"
+                  offsetFromSymbolStart = "259">
+               </Location>
+               <Location
+                  uuid = "A85F0DDF-39CB-4918-AABF-42D900CEFB11 - 888ca81f3f479dd7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in ALTT.SubscriptionViewController.paymentApi(isPlanId: Swift.String, packageMode: Swift.String, location: __C.NSMutableDictionary, state: Swift.String, packageId: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "563"
+                  endingLineNumber = "563"
+                  offsetFromSymbolStart = "36734">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "BB25602C-0B86-4902-844E-5F21097C4888"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "270"
+            endingLineNumber = "270"
+            landmarkName = "paymentButtonAction(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "BB25602C-0B86-4902-844E-5F21097C4888 - 4dba3f05ef64304"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "271"
+                  endingLineNumber = "271"
+                  offsetFromSymbolStart = "241">
+               </Location>
+               <Location
+                  uuid = "BB25602C-0B86-4902-844E-5F21097C4888 - a12deb6493045cdd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "272"
+                  endingLineNumber = "272"
+                  offsetFromSymbolStart = "39499">
+               </Location>
+               <Location
+                  uuid = "BB25602C-0B86-4902-844E-5F21097C4888 - 4dba3f05ef64346"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "273"
+                  endingLineNumber = "273"
+                  offsetFromSymbolStart = "241">
+               </Location>
+               <Location
+                  uuid = "BB25602C-0B86-4902-844E-5F21097C4888 - a12deb6493045c9f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "270"
+                  endingLineNumber = "270"
+                  offsetFromSymbolStart = "29726">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8C95ADC9-4B0E-412A-BD24-76712ACCEE0D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "192"
+            endingLineNumber = "192"
+            landmarkName = "paymentButtonAction(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "8C95ADC9-4B0E-412A-BD24-76712ACCEE0D - a12deb649304a28c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "193"
+                  endingLineNumber = "193"
+                  offsetFromSymbolStart = "514">
+               </Location>
+               <Location
+                  uuid = "8C95ADC9-4B0E-412A-BD24-76712ACCEE0D - a12deb649304a28c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "193"
+                  endingLineNumber = "193"
+                  offsetFromSymbolStart = "349">
+               </Location>
+               <Location
+                  uuid = "8C95ADC9-4B0E-412A-BD24-76712ACCEE0D - a12deb649304a26d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #4 (Swift.Optional&lt;Swift.Array&lt;ALTT.InAppPurchaseReceipt&gt;&gt;, Swift.Optional&lt;ALTT.InAppPurchaseError&gt;) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "192"
+                  endingLineNumber = "192"
+                  offsetFromSymbolStart = "368">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "930A1EBF-64E3-4018-B0B3-1E53DC3990B0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "513"
+            endingLineNumber = "513"
+            landmarkName = "paymentApi(isPlanId:packageMode:location:state:packageId:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8F327020-F2E9-4578-9D83-20BFB2D24B82"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "514"
+            endingLineNumber = "514"
+            landmarkName = "paymentApi(isPlanId:packageMode:location:state:packageId:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "149"
+            endingLineNumber = "149"
+            landmarkName = "paymentButtonAction(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6 - b0e77919f9441a1a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "150"
+                  endingLineNumber = "150"
+                  offsetFromSymbolStart = "3970">
+               </Location>
+               <Location
+                  uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6 - e4df62eda99cbabc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "150"
+                  endingLineNumber = "150"
+                  offsetFromSymbolStart = "447">
+               </Location>
+               <Location
+                  uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6 - b0e77919f9441a3b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "151"
+                  endingLineNumber = "151"
+                  offsetFromSymbolStart = "151">
+               </Location>
+               <Location
+                  uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6 - e4df62eda99cbb43"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "149"
+                  endingLineNumber = "149"
+                  offsetFromSymbolStart = "390">
+               </Location>
+               <Location
+                  uuid = "5D6CF682-4D78-4222-801A-94E9E86FE6C6 - b0e77919f9441a1a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in ALTT.SubscriptionPaymentViewController.paymentButtonAction(Any) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Views/contactus/Login/Subscription/SubscriptionPaymentViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "150"
+                  endingLineNumber = "150"
+                  offsetFromSymbolStart = "151">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F9B54555-ED2F-4E82-AAA0-F32AE400FB43"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "158"
+            endingLineNumber = "158"
+            landmarkName = "popularButtonPressed(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6D79784C-61EB-48C6-9D95-0C8A8E461480"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "133"
+            endingLineNumber = "133"
+            landmarkName = "networkReceived(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "76ED7224-465B-4057-B6A1-ADE2564FA622"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "138"
+            endingLineNumber = "138"
+            landmarkName = "poupularContent()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1195B7C1-518F-44EB-A7A0-EE0839344976"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "44"
+            endingLineNumber = "44"
+            landmarkName = "viewDidLoad()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D6264A7B-E3A6-41D9-A152-BD1201AC8787"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "370"
+            endingLineNumber = "370"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "49779B4F-6AC6-4B5F-8E2E-F6D35652B8F9"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "369"
+            endingLineNumber = "369"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "20DA252F-C38C-4345-8C0A-AE4AFF32CDC5"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "378"
+            endingLineNumber = "378"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "20DA252F-C38C-4345-8C0A-AE4AFF32CDC5 - 7d4068ae7e58779e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getRecentContentList(reAuthorizeForExpiredToken: Swift.Bool, u_id: Swift.String, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "378"
+                  endingLineNumber = "378"
+                  offsetFromSymbolStart = "1512">
+               </Location>
+               <Location
+                  uuid = "20DA252F-C38C-4345-8C0A-AE4AFF32CDC5 - e0bd61fad3975b37"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getRecentContentList(reAuthorizeForExpiredToken: Swift.Bool, u_id: Swift.String, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "379"
+                  endingLineNumber = "379"
+                  offsetFromSymbolStart = "80">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8254E5FC-C243-48AE-A60B-CA45EED2A706"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "374"
+            endingLineNumber = "374"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "EB1B69ED-35FB-4C32-9B93-BBE8B0C38FC3"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "372"
+            endingLineNumber = "372"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "588C4A7F-C2B8-4329-8C8C-3D593784F9C1"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "45"
+            endingLineNumber = "45"
+            landmarkName = "viewDidLoad()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E6B9D50B-2B7B-4C37-8689-C6A51B79C331"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "424"
+            endingLineNumber = "424"
+            landmarkName = "getPopularContentList(reAuthorizeForExpiredToken:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "430D7050-118F-4DC6-9064-6CEE0E4516CA"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "433"
+            endingLineNumber = "433"
+            landmarkName = "getPopularContentList(reAuthorizeForExpiredToken:maxCount:offSet:completion:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "430D7050-118F-4DC6-9064-6CEE0E4516CA - bc64ae0aa58e5888"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; () in closure #1 () -&gt; () in closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getPopularContentList(reAuthorizeForExpiredToken: Swift.Bool, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "433"
+                  endingLineNumber = "433"
+                  offsetFromSymbolStart = "239">
+               </Location>
+               <Location
+                  uuid = "430D7050-118F-4DC6-9064-6CEE0E4516CA - bc64ae0aa58e5888"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; () in closure #1 () -&gt; () in closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getPopularContentList(reAuthorizeForExpiredToken: Swift.Bool, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "433"
+                  endingLineNumber = "433"
+                  offsetFromSymbolStart = "668">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B6B65585-3C50-475F-927D-61DB23DD5605"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "440"
+            endingLineNumber = "440"
+            landmarkName = "getPopularContentList(reAuthorizeForExpiredToken:maxCount:offSet:completion:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "B6B65585-3C50-475F-927D-61DB23DD5605 - 4bc9dedab3165446"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getPopularContentList(reAuthorizeForExpiredToken: Swift.Bool, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "440"
+                  endingLineNumber = "440"
+                  offsetFromSymbolStart = "1115">
+               </Location>
+               <Location
+                  uuid = "B6B65585-3C50-475F-927D-61DB23DD5605 - 4bc9dedab3165446"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;ALTT.HTTPResponse&gt;, Swift.Optional&lt;Swift.String&gt;) -&gt; () in static ALTT.HTTPRequests.getPopularContentList(reAuthorizeForExpiredToken: Swift.Bool, maxCount: Swift.String, offSet: Swift.String, completion: (Swift.Optional&lt;ALTT.APIResponse&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/Network/HTTP/HTTPRequests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "440"
+                  endingLineNumber = "440"
+                  offsetFromSymbolStart = "1143">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4C3CD0EE-0397-48BC-9A17-875225CD73F6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Home/ViewAllViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "259"
+            endingLineNumber = "259"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "13881882-D0EF-4704-8DD2-2C5EED0E9968"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Home/ViewAllViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "258"
+            endingLineNumber = "258"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1AD98782-31FE-479F-9775-63FA1D7A2862"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Home/ViewAllViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "251"
+            endingLineNumber = "251"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C4435E7B-B827-4BEA-B1BC-08C28CDD29FD"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTP.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "158"
+            endingLineNumber = "158"
+            landmarkName = "doParse(response:type:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F19E5EFD-A2C5-4A78-852D-2FD5136B3CF6"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "419"
+            endingLineNumber = "419"
+            landmarkName = "getPopularContentList(reAuthorizeForExpiredToken:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2694FC4B-DD3C-440F-A303-FE6B881915B7"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "412"
+            endingLineNumber = "412"
+            landmarkName = "getPopularContentList(reAuthorizeForExpiredToken:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.ExceptionBreakpoint">
+         <BreakpointContent
+            uuid = "807C76DE-797B-4D59-9BCD-B3DDDDDF669A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            breakpointStackSelectionBehavior = "1"
+            scope = "1"
+            stopOnStyle = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6050F488-3D93-4B4C-88E3-ED0FAEF3814C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/HeaderCollectionReusableView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "13"
+            endingLineNumber = "13"
+            landmarkName = "awakeFromNib()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "32551D8A-3257-4DE9-98B7-E3425514D0CD"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "507"
+            endingLineNumber = "507"
+            landmarkName = "searchByTag(tagString:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "32551D8A-3257-4DE9-98B7-E3425514D0CD - b96ab655f2fd746c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in ALTT.SearchViewController.searchByTag(tagString: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/TabBar/Search/SearchViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "508"
+                  endingLineNumber = "508"
+                  offsetFromSymbolStart = "876">
+               </Location>
+               <Location
+                  uuid = "32551D8A-3257-4DE9-98B7-E3425514D0CD - 85fc90a5f5eca019"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ALTT.SearchViewController.searchByTag(tagString: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/TabBar/Search/SearchViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "508"
+                  endingLineNumber = "508"
+                  offsetFromSymbolStart = "196">
+               </Location>
+               <Location
+                  uuid = "32551D8A-3257-4DE9-98B7-E3425514D0CD - b96ab655f2fd740b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in ALTT.SearchViewController.searchByTag(tagString: Swift.String) -&gt; ()"
+                  moduleName = "ALTT"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/manoj/Downloads/altb_ios%20M/altb/altb/TabBar/Search/SearchViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "509"
+                  endingLineNumber = "509"
+                  offsetFromSymbolStart = "285">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B21D1A09-C225-4DA6-837A-BC54FCD5C7D9"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Details/ContentDetailViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1764"
+            endingLineNumber = "1764"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AB55E474-6E14-4956-AB0B-66D927D6ADCF"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "271"
+            endingLineNumber = "271"
+            landmarkName = "popularContentAction()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3B125A6F-96F8-41EA-9A89-CBA1A246C5F9"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/TabBar/Search/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "277"
+            endingLineNumber = "277"
+            landmarkName = "popularContentAction()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "366E2BF8-B800-4EDD-AB6B-B2529A764891"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "373"
+            endingLineNumber = "373"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "93D4F9F5-9A46-4330-BE1F-8F4DBC686004"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "altb/Network/HTTP/HTTPRequests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "368"
+            endingLineNumber = "368"
+            landmarkName = "getRecentContentList(reAuthorizeForExpiredToken:u_id:maxCount:offSet:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
